@@ -11,5 +11,6 @@
   "key.starlight_player.favorite": "收藏当前歌曲",
   "key.starlight_player.local": "打开本地音乐",
   "key.starlight_player.queue": "打开播放队列",
-  "key.starlight_player.autohide": "常驻 / 自动淡出"
+  "key.starlight_player.autohide": "常驻 / 自动淡出",
+  "key.starlight_player.update_page": "打开更新页面"
 }

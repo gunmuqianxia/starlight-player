@@ -11,5 +11,6 @@
   "key.starlight_player.favorite": "Favorite current track",
   "key.starlight_player.local": "Open local music",
   "key.starlight_player.queue": "Open queue",
-  "key.starlight_player.autohide": "Persistent / auto-hide"
+  "key.starlight_player.autohide": "Persistent / auto-hide",
+  "key.starlight_player.update_page": "Open update page"
 }

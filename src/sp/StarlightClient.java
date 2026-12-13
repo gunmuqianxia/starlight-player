@@ -7,5 +7,6 @@ public final class StarlightClient implements ClientModInitializer {
     @Override
     public void onInitializeClient() {
         Keybinds.ensureRegistered();
+        Updater.checkAsync();
     }
 }

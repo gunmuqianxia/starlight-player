@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "starlight_player",
-  "version": "0.4.0",
+  "version": "0.4.1",
   "name": "星海播放器 · Starlight Player",
   "description": "客户端音乐播放器：网易云 / 酷狗 / Audius 自由音乐 / 本地，液态玻璃常驻播放条、真实频谱、歌词、颜色轮盘与原版按键配置。",
   "authors": [
