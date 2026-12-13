@@ -1,0 +1,26 @@
+Starlight Player 0.1.0
+
+Audio decoding uses the unmodified JavaZoom JLayer 1.0.1 library.
+Copyright JavaZoom and the original JLayer contributors.
+Project: https://www.javazoom.net/javalayer/javalayer.html
+Source archive: https://repo.maven.apache.org/maven2/javazoom/jlayer/1.0.1/jlayer-1.0.1-sources.jar
+
+JLayer source headers license the library under GNU Library General Public
+License version 2 or (at your option) any later version. This distribution
+uses the LGPL 2.1-or-later option. The full LGPL 2.1 text is included as
+COPYING-JLAYER.txt. A copy of the unmodified 1.0.1 sources is distributed
+alongside the mod in the source package.
+
+The decoder remains a separate nested JAR at
+META-INF/jars/starlight-jlayer-1.0.1.jar, with only Fabric loader metadata
+added. Its bytecode and resources are unchanged. You may replace that JAR
+with a modified compatible implementation under the LGPL terms. The
+Fabric dependency ID for the nested library is starlight_jlayer.
+
+Gson, Minecraft, LWJGL and Fabric Mixin are provided by the game/loader;
+they are not bundled in this mod.
+
+Platform integrations use provider-hosted public HTTPS search/playback
+interfaces. The providers retain copyright, account and regional controls.
+No song files, account credentials, third-party proxy service or restricted
+content access mechanism is bundled with the mod.

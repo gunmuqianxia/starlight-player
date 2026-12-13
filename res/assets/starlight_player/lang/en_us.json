@@ -1,0 +1,15 @@
+{
+  "key.categories.starlight_player": "Starlight Player",
+  "key.starlight_player.toggle": "Open player",
+  "key.starlight_player.pause": "Play / pause",
+  "key.starlight_player.next": "Next track",
+  "key.starlight_player.previous": "Previous track",
+  "key.starlight_player.stop": "Stop playback",
+  "key.starlight_player.volume_up": "Volume +5%",
+  "key.starlight_player.volume_down": "Volume -5%",
+  "key.starlight_player.hud": "Toggle mini player",
+  "key.starlight_player.favorite": "Favorite current track",
+  "key.starlight_player.local": "Open local music",
+  "key.starlight_player.queue": "Open queue",
+  "key.starlight_player.autohide": "Persistent / auto-hide"
+}

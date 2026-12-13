@@ -1,0 +1,15 @@
+{
+  "key.categories.starlight_player": "星海播放器",
+  "key.starlight_player.toggle": "打开播放器",
+  "key.starlight_player.pause": "播放 / 暂停",
+  "key.starlight_player.next": "下一首",
+  "key.starlight_player.previous": "上一首",
+  "key.starlight_player.stop": "停止播放",
+  "key.starlight_player.volume_up": "音量 +5%",
+  "key.starlight_player.volume_down": "音量 -5%",
+  "key.starlight_player.hud": "显示 / 隐藏播放条",
+  "key.starlight_player.favorite": "收藏当前歌曲",
+  "key.starlight_player.local": "打开本地音乐",
+  "key.starlight_player.queue": "打开播放队列",
+  "key.starlight_player.autohide": "常驻 / 自动淡出"
+}

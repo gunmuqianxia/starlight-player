@@ -1,0 +1,7 @@
+build/
+runtime-test/
+backups/
+*.jar
+!gradle-wrapper.jar
+hs_err_pid*.log
+replay_pid*.log

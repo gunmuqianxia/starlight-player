@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "starlight_player",
+  "version": "0.4.0",
+  "name": "星海播放器 · Starlight Player",
+  "description": "客户端音乐播放器：网易云 / 酷狗 / Audius 自由音乐 / 本地，液态玻璃常驻播放条、真实频谱、歌词、颜色轮盘与原版按键配置。",
+  "authors": [
+    "QianXia server pack"
+  ],
+  "license": "MIT",
+  "environment": "client",
+  "icon": "assets/starlight_player/icon.png",
+  "mixins": [
+    "starlight_player.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "starlight_jlayer": ">=1.0.1",
+    "fabric-key-binding-api-v1": "*"
+  },
+  "jars": [
+    {
+      "file": "META-INF/jars/starlight-jlayer-1.0.1.jar"
+    }
+  ],
+  "entrypoints": {
+    "client": [
+      "sp.StarlightClient"
+    ]
+  }
+}
